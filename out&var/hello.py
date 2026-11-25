@@ -1,0 +1,6 @@
+print("Name : Pranjal")
+print("Branch : Computer Science")
+print("Year : Y26")
+print("Introduction:")      
+print("Hi Guys,My name is Pranjal Kaura and I ams studying Computer Science at LNMIIT.")
+print("My hobbies are playing Badminton, Programming and singing(sometimes)")
