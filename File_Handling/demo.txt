@@ -1,0 +1,4 @@
+1.Python is a very fast and efficient language.
+2.Python's synatx is readable and easy to understand.
+3.Python is best used in Data Analysis and Machine Learning.
+4.Python is the most popular and beginner-friendly language.
