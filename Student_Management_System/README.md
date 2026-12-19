@@ -39,4 +39,3 @@ Student records are stored in a JSON File attached in this folder, so that the i
 The project uses:
 1. json.dump() to save student records.
 2. json.load() to retrieve previously saved records.
-
