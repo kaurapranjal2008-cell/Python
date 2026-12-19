@@ -1,0 +1,29 @@
+[
+    {
+        "name": "Rakesh Kumar",
+        "roll": "123",
+        "marks": [
+            34.0,
+            89.0,
+            90.0
+        ]
+    },
+    {
+        "name": "Saksham Tiwari",
+        "roll": "124",
+        "marks": [
+            78.0,
+            98.0,
+            100.0
+        ]
+    },
+    {
+        "name": "Ayush Sharma",
+        "roll": "125",
+        "marks": [
+            90.0,
+            96.0,
+            89.0
+        ]
+    }
+]
